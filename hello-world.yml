@@ -1,0 +1,15 @@
+name: greeting
+
+on:
+  push:
+    branches:
+      -main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: greeting
+      run: echo "Hello World!"
+    -name: déclancheurs
+      uses: action
